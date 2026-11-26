@@ -6,7 +6,7 @@
 
 window.OUTREACH_EVENTS = {
 
-    "261122": {
+    "261129": {
 
         description:
             "SPACETIME!",
